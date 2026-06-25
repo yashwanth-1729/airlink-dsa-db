@@ -1,0 +1,11 @@
+# Compiled output
+/bin/
+*.class
+
+# Local SQLite database (created at runtime)
+airlink.db
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.tmp
